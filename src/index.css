@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* =========================
+   THEME CONFIGURATION
+========================= */
+
+@theme {
+
+  /* COLORS */
+
+  --color-primary: #fbbf24;
+
+  --color-dark: #09090b;
+
+  --color-card: #18181b;
+
+  --color-muted: #a1a1aa;
+
+  /* FONTS */
+
+  --font-heading: "Poppins", sans-serif;
+
+  --font-body: "Inter", sans-serif;
+
+  /* RADIUS */
+
+  --radius-card: 24px;
+
+  /* SHADOW */
+
+  --shadow-card:
+    0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* RESET */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root{
+  width: 100%;
+  min-height: 100%;
+}
+
+body{
+  background: var(--color-dark);
+
+  color: white;
+
+  font-family: var(--font-body);
+
+  overflow-x: hidden;
+}
